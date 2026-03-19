@@ -28,7 +28,7 @@ window {
     color: #faf9f5;
     padding: 10px 14px;
     font-family: "Noto Sans", "Cantarell", sans-serif;
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 500;
     caret-color: #d97757;
 }
@@ -95,9 +95,7 @@ class QuestionOverlay(Gtk.Window):
             self, Gtk4LayerShell.KeyboardMode.EXCLUSIVE
         )
         Gtk4LayerShell.set_anchor(self, Gtk4LayerShell.Edge.BOTTOM, True)
-        Gtk4LayerShell.set_anchor(self, Gtk4LayerShell.Edge.RIGHT, True)
-        Gtk4LayerShell.set_margin(self, Gtk4LayerShell.Edge.BOTTOM, 24)
-        Gtk4LayerShell.set_margin(self, Gtk4LayerShell.Edge.RIGHT, 24)
+        Gtk4LayerShell.set_margin(self, Gtk4LayerShell.Edge.BOTTOM, 80)
 
         self._build_ui()
         self._apply_css()
@@ -107,7 +105,7 @@ class QuestionOverlay(Gtk.Window):
         self.add_controller(key_ctrl)
 
     def _build_ui(self):
-        self.set_default_size(460, -1)
+        self.set_default_size(680, -1)
 
         container = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=0)
         container.set_name("container")
